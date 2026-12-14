@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Personal Finance Tracker</title>
+    </head>
+    <body>
+        <h1 style = "color:blueviolet;">Personal Finance Tracker</h1>
+        <p style = "color:darkgoldenrod;">Welcome to my finance tracker where you can track all your expenses</p>
+        <hr>
+        <div>
+            <h2 style = "color:blue; text-align: left;">Total Balance</h2>
+            <p style = "color:blue; text-align: left;">1,05,000</p>
+        </div>
+        <hr>
+        <div>
+            <h2 style = "color: rgb(0, 131, 160);">Total Income</h2>
+            <p style = "color: rgb(0, 131, 160);">1,50,000</p>
+        </div>
+        <hr>
+        <div>
+            <h2 style = "color: darkmagenta;">Total Expense</h2>
+            <p style = "color: darkmagenta;">45,000</p>
+        </div>
+        <hr>
+        <h2 style = "color:rgb(0, 219, 146);">Recent Transactions</h2>
+        <table>
+            <tr>
+                <th>Transaction</th>
+                <th>Amount</th>
+                <th>Category</th>
+                <th>Date</th>
+            </tr>
+            <tr>
+                <td>Shopping</td>
+                <td>45,000</td>
+                <td>Personal</td>
+                <td>February 4 </td>
+            </tr>
+            <tr>
+                <td>Salary</td>
+                <td>1,50,000</td>
+                <td>Income</td>
+                <td>February 1 2026</td>
+            </tr>
+        </table>
+        <h2 style = "color: rgb(94, 75, 198);">Add Transaction</h2>
+        <form>
+            <label for="transaction">Transaction Name</label>
+            <input type = "text" id = "transaction" name = "transaction" placeholder="Enter Transaction Name" required>
+            <br>
+            <label for="amount">Amount</label>
+            <input type="number" id = "amount" name = "amount" placeholder="Enter Amount" required>
+            <br>
+            <label for="type">Transaction Type</label>
+            <select id = "type" name = "type" required>
+                <option>Income</option>
+                <option>Expense</option>
+            </select>
+            <br>
+            <label for="category">Category</label>
+            <select id = "category" name = "category" required>
+                <option>Shopping</option>
+                <option>Food</option>
+                <option>Bills</option>
+                <option>Salary</option>
+            </select>
+            <br>
+            <label for="date">Date</label>
+            <input type="date" id = "date" name = "date">
+            <br>
+            <button type="submit">Add Transaction</button>
+        </form>
+    </body>
+</html>
